@@ -1,0 +1,1 @@
+Paper 02 — Reproduction experiment log\nPaper: https://doi.org/10.3390/app15179518\nDataset: MovieLens 100K\nRandom seed base: 42\nRepetitions: 10\nTrain/test split: 75%/25%\nSelected test users per repetition: 20\nTop-N: 15\nGenre profiles built from training ratings only.\nSee notebook notes for implementation assumptions.\n
