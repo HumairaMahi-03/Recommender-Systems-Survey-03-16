@@ -163,6 +163,9 @@ The survey also focuses on:
 
 Ongoing — Research paper collection, literature analysis, and experimental reproduction.
 
+## A movie Recomendation system 
+- https://movie-recommendation-system-6xkck4mgywmzmsk3kbaa9t.streamlit.app/
+
 ---
 
 **Academic Project:** Machine Learning Survey  
